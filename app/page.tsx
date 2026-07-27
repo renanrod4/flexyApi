@@ -34,9 +34,9 @@ export default function Home() {
           <p className="description">Build your perfect API endpoint with three simple parameters</p>
           <div className="cards">
             <Code />
-            <Card icon={<FiDatabase size={25} />} title={'context'} description={'Give context to the AI about what kind of data you want to generate. This helps the AI understand the domain and create realistic, relevant data.'} code={'Example: recipes, users, products'} color={'purple'} optional={false} />
-            <Card icon={<LuBraces size={25} />} title={'params'} description={'Define the structure of each JSON object. Use + to separate fields, {} for nested objects, and [] for arrays. The AI will generate data matching your exact schema.'} code='name+address{street+city}+tags[name]' color={'green'} optional={false} />
-            <Card icon={<FaListUl size={25} />} title={'jsonlen'} description={'Specify how many items you want in your JSON array. If not provided, the AI will decide the optimal quantity based on your context.'} code={'Example: recipes, users, products'} color={'red'} optional={true} />
+            <Card icon={<FiDatabase size={20} />} title={'context'} description={'Give context to the AI about what kind of data you want to generate. This helps the AI understand the domain and create realistic, relevant data.'} code={'Example: recipes, users, products'} color={'purple'} optional={false} />
+            <Card icon={<LuBraces size={20} />} title={'params'} description={'Define the structure of each JSON object. Use + to separate fields, {} for nested objects, and [] for arrays. The AI will generate data matching your exact schema.'} code='name+address{street+city}+tags[name]' color={'green'} optional={false} />
+            <Card icon={<FaListUl size={20} />} title={'jsonlen'} description={'Specify how many items you want in your JSON array. If not provided, the AI will decide the optimal quantity based on your context.'} code={'Example: 1,2,3...'} color={'red'} optional={true} />
           </div>
 
         </Section>

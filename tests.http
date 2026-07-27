@@ -1,0 +1,20 @@
+# Example Usage
+POST /api/json
+Content-Type: application/x-ai-schema
+
+{
+	context: recipes
+    jsonlen: 5
+    params: {
+        name: str
+        price: decimal
+        available: bool
+        ingredients: [
+            {
+                name: str
+                quantity: int // no need to specify units, use the SI unit system
+            }
+        ]
+        countryOfOrigin: str // must be capitalized and not abbreviated
+    }
+}`
